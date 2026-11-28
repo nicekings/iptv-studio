@@ -4,6 +4,8 @@
 
 [Tải bản cài đặt / Download installer](https://github.com/nicekings/iptv-studio/releases/latest) · [Lịch sử phiên bản / Changelog](CHANGELOG.md)
 
+**Android TV và Fire TV Stick** · [APK cài thử 0.1.3 / TV test APK](https://github.com/nicekings/iptv-studio/releases/tag/tv-v0.1.3) · [Hướng dẫn cài trên TV](docs/ANDROID-TV.md)
+
 ## Tiếng Việt
 
 Một nơi để xem Live TV, phim và series từ nguồn M3U/Xtream của bạn, theo dõi lịch chương trình XMLTV và kết nối OBS Studio/XSplit để ghi nội dung.
