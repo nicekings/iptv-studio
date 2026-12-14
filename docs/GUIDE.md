@@ -1,4 +1,4 @@
-# IPTV Studio 0.5.0 — Windows x64
+# IPTV Studio 0.5.1 — Windows x64
 
 IPTV Studio miễn phí, không cần trial hoặc key. Mọi tính năng đều sử dụng được mà không phải ủng hộ. App không cung cấp kênh hay tài khoản IPTV; hãy thêm nguồn bạn có quyền sử dụng.
 

@@ -2,7 +2,7 @@
 
 **Ứng dụng IPTV miễn phí cho Windows x64 · Free IPTV player for Windows x64**
 
-[Tải bản cài đặt / Download installer](https://github.com/nicekings/iptv-studio/releases/latest) · [Lịch sử phiên bản / Changelog](CHANGELOG.md)
+[Windows 0.5.1 · Tải bộ cài / Download installer](https://github.com/nicekings/iptv-studio/releases/latest) · [Lịch sử phiên bản / Changelog](CHANGELOG.md)
 
 **Android TV và Fire TV Stick** · [APK cài thử 0.1.3 / TV test APK](https://github.com/nicekings/iptv-studio/releases/tag/tv-v0.1.3) · [Hướng dẫn cài trên TV](docs/ANDROID-TV.md)
 
@@ -22,10 +22,10 @@ App **không cung cấp sẵn kênh hoặc tài khoản IPTV**. Bạn tự thêm
 ### Cài đặt
 
 1. Mở [Releases mới nhất](https://github.com/nicekings/iptv-studio/releases/latest).
-2. Tải file **Setup.exe** cho Windows x64 và cài đặt. Không cần cài riêng .NET.
+2. Tải tệp **IPTV-Studio-Setup.exe** cho Windows x64 và cài đặt. Không cần cài riêng .NET.
 3. Chọn **Thêm nguồn**, nhập M3U hoặc thông tin Xtream của bạn.
 
-Nếu dùng ZIP, giải nén toàn bộ và giữ các thư mục đi kèm. Bản 0.4.0 trở về trước cần cài bản 0.5.0 một lần để bắt đầu nhận các lần cập nhật tiếp theo. Dữ liệu cũ được giữ lại.
+Nếu dùng ZIP, giải nén toàn bộ và giữ các thư mục đi kèm. Bản 0.4.0 trở về trước cần cài bản 0.5.1 một lần để bắt đầu nhận các lần cập nhật tiếp theo. Dữ liệu cũ được giữ lại.
 
 Xem [hướng dẫn sử dụng](docs/GUIDE.md), [kết nối OBS/XSplit](docs/RECORDING.md) và [thông tin thư viện](docs/THIRD-PARTY.md).
 

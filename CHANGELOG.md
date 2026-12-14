@@ -1,5 +1,23 @@
 # IPTV Studio — Changelog
 
+## 0.5.1 · 2026-12-14
+
+[Tải bộ cài / Download installer](https://github.com/nicekings/iptv-studio/releases/download/v0.5.1/IPTV-Studio-Setup.exe) · [ZIP portable](https://github.com/nicekings/iptv-studio/releases/download/v0.5.1/IPTV-Studio-0.5.1-win-x64.zip)
+
+- Duyệt và lọc thư viện lớn nhanh hơn theo nguồn, nhóm và loại nội dung.
+- Khi máy chủ Xtream chỉ trả một phần danh mục, ứng dụng giữ các mục đã lưu cho phần chưa tải được.
+- Giữ danh sách tập, yêu thích và tiến độ xem khi nguồn phim bộ tạm thời gián đoạn.
+
+Đã thử nâng cấp từ 0.5.0 và kiểm tra dữ liệu sau khi cài. Thông tin cập nhật có chữ ký ECDSA. Tệp EXE chưa được ký Authenticode.
+
+### English
+
+- Browse and filter large libraries faster by source, group and media type.
+- Keep previously saved entries for any sections missing from a partial Xtream refresh.
+- Preserve episodes, favorites and playback progress when the series catalog is temporarily unavailable.
+
+Tested the upgrade from 0.5.0 with user data retained. The update manifest is signed with ECDSA. The Windows executables are not Authenticode-signed.
+
 ## 0.5.0 · 2026-11-18
 
 - IPTV Studio miễn phí, không còn trial, nhập key hay giới hạn thời gian sử dụng.
