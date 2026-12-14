@@ -4,7 +4,7 @@
 
 [Windows 0.5.1 · Tải bộ cài / Download installer](https://github.com/nicekings/iptv-studio/releases/latest) · [Lịch sử phiên bản / Changelog](CHANGELOG.md)
 
-**Android TV và Fire TV Stick** · [APK cài thử 0.1.3 / TV test APK](https://github.com/nicekings/iptv-studio/releases/tag/tv-v0.1.3) · [Hướng dẫn cài trên TV](docs/ANDROID-TV.md)
+**Android TV và Fire TV Stick** · [APK cài thử 0.1.5 / TV test APK](https://github.com/nicekings/iptv-studio/releases/tag/tv-v0.1.5) · [Hướng dẫn cài trên TV](docs/ANDROID-TV.md)
 
 ## Tiếng Việt
 

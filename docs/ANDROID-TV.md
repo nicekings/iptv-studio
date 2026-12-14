@@ -1,12 +1,14 @@
-# IPTV Studio TV 0.1.3
+# IPTV Studio TV 0.1.5
 
-[Tải APK cài thử](https://github.com/nicekings/iptv-studio/releases/download/tv-v0.1.3/IPTV-Studio-TV-0.1.3.apk)
+[Tải APK cài thử](https://github.com/nicekings/iptv-studio/releases/download/tv-v0.1.5/IPTV-Studio-TV-0.1.5.apk) · [Mã SHA-256](https://github.com/nicekings/iptv-studio/releases/download/tv-v0.1.5/IPTV-Studio-TV-0.1.5.apk.sha256)
+
+Bản cài thử dùng cùng chứng chỉ với APK 0.1.3 và 0.1.4 đã phát hành để thử nghiệm. Để giữ dữ liệu, cài đè và giữ nguyên ứng dụng cũ trên TV.
 
 Ứng dụng xem nguồn IPTV cá nhân trên Android TV 7.1 trở lên và Fire TV Stick chạy Fire OS 6 trở lên. APK có thư viện cho ARM 32 bit và 64 bit. Mục tiêu cài thử gồm Fire TV Stick 4K đời 2018, Lite và các đời 4K Max chạy Fire OS. Các mẫu này còn chờ kiểm tra trên máy thật. Các dòng chạy Vega OS cần ứng dụng dành riêng cho Vega. [Tra cứu mẫu thiết bị Amazon](https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices.html)
 
 ## Cài trên Android TV
 
-1. Chép **IPTV-Studio-TV-0.1.3.apk** vào USB, cắm vào TV và mở tệp bằng trình quản lý tệp trên TV.
+1. Chép **IPTV-Studio-TV-0.1.5.apk** vào USB, cắm vào TV và mở tệp bằng trình quản lý tệp trên TV.
 2. Nếu TV yêu cầu quyền cài ứng dụng từ nguồn này, cấp quyền cho trình quản lý tệp vừa dùng rồi chọn **Cài đặt**.
 3. Mở **IPTV Studio** trong danh sách ứng dụng. Nếu đã kết nối TV với ADB, có thể dùng lệnh cài ở phần dưới.
 
@@ -19,7 +21,7 @@
 ```powershell
 .\adb.exe connect 192.168.1.24:5555
 .\adb.exe devices
-.\adb.exe -s 192.168.1.24:5555 install -r .\IPTV-Studio-TV-0.1.3.apk
+.\adb.exe -s 192.168.1.24:5555 install -r .\IPTV-Studio-TV-0.1.5.apk
 ```
 
 4. Mở **IPTV Studio** trong thư viện ứng dụng. Trên Fire OS có thể mở qua **Settings → Applications → Manage Installed Applications → IPTV Studio → Launch application**. [Hướng dẫn ADB của Amazon](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device)
@@ -35,3 +37,16 @@
 - Khi xem kênh toàn màn hình, **Lên/Xuống** đổi kênh trong danh sách đang xem, **OK** mở điều khiển và **Back** quay lại kênh đang chọn. Trong **Phim bộ**, chọn bộ phim, mùa rồi tập. Mục **Xem tiếp** lưu tiến độ phim và từng tập.
 - Nút **cờ Việt Nam hoặc cờ Vương quốc Anh** kèm chữ **Tiếng Việt** hoặc **English** ở cuối thư viện hoặc góc trên của màn hình nguồn đổi ngôn ngữ. Mỗi nguồn có danh mục, mục yêu thích và tiến độ riêng. Khả năng giải mã video và âm thanh phụ thuộc thiết bị.
 - Nếu làm mới nguồn thất bại, nhấn **Back** để duyệt danh mục đã lưu. Phát nội dung trực tuyến vẫn cần kết nối với máy chủ của nguồn.
+
+## Xem khi đường truyền chập chờn
+
+- Nếu phát trực tiếp bị gián đoạn, chờ thông báo **Đang kết nối lại…**. Ứng dụng có thể mở lại luồng hoặc đổi giữa MPEG-TS và HLS của cùng kênh Xtream. Sau khi một định dạng phát ổn định, lần mở kênh sau sẽ ưu tiên định dạng đó.
+- Khi đã vào được kênh, ứng dụng theo dõi khung hình. Nếu hình ngừng tiến khoảng 12 giây, ứng dụng thử phục hồi dù tiếng còn phát. Lần mở đầu có thể mất lâu hơn. Tạm dừng bằng remote sẽ dừng việc kiểm tra đứng hình.
+- Nếu thấy **Thử lại**, nhấn **OK** để bắt đầu lượt thử mới. Khi bảng điều khiển đóng, dùng **Lên/Xuống** để chuyển kênh. **Back** thoát phát và dừng các lượt thử đang chờ.
+- Nếu mạng không đủ tốc độ duy trì hình ảnh, chọn phiên bản HD hoặc SD khác của kênh nếu nguồn có cung cấp. Đổi giữa MPEG-TS và HLS có thể vẫn dùng cùng tốc độ dữ liệu. Với tài khoản giới hạn một luồng, đóng phiên phát ở thiết bị khác trước khi xem.
+
+## Cập nhật và khôi phục nguồn
+
+- Khi mở ứng dụng, TV kiểm tra bản mới trên GitHub. Nếu không có bản mới, ứng dụng bỏ qua lần kiểm tra tự động khi mở lại trong vòng sáu giờ. Để chủ động kiểm tra, mở **Nguồn → Cập nhật**. Khi có bản mới, chọn **Tải và cài đặt**, cho phép cài từ IPTV Studio nếu TV yêu cầu và xác nhận trong trình cài đặt của hệ thống. Nếu Fire OS không mở được trình cài đặt, dùng lệnh ADB ở trên.
+- Ứng dụng kiểm tra dung lượng, SHA-256, tên gói, phiên bản và chứng chỉ của APK. Dùng bản cùng khóa ký để giữ dữ liệu. Nếu TV báo khác chữ ký, giữ bản đã cài cho tới khi có bản phù hợp.
+- Khi Xtream bị ngắt trong lúc tải theo nhóm, dùng lại cùng nguồn và tài khoản để thử lại. Trong vòng 24 giờ, ứng dụng có thể dùng lại các nhóm đã tải xong nếu bộ nhớ đệm vẫn còn.
