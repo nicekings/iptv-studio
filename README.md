@@ -1,12 +1,14 @@
 # IPTV Studio
 
-**Ứng dụng IPTV miễn phí cho Windows x64 · Free IPTV player for Windows x64**
+**IPTV Studio · Windows x64, Android, Android TV & Fire TV Stick**
 
 [Windows 0.5.1 · Tải bộ cài / Download installer](https://github.com/nicekings/iptv-studio/releases/latest) · [Lịch sử phiên bản / Changelog](CHANGELOG.md)
 
+**Điện thoại Android** · [Tải APK 0.1.1 / Download phone APK](https://github.com/nicekings/iptv-studio/releases/download/android-v0.1.1/IPTV-Studio-Android-0.1.1.apk) · [Hướng dẫn cài đặt / Phone guide](docs/ANDROID-PHONE.md)
+
 **Android TV và Fire TV Stick** · [APK cài thử 0.1.5 / TV test APK](https://github.com/nicekings/iptv-studio/releases/tag/tv-v0.1.5) · [Hướng dẫn cài trên TV](docs/ANDROID-TV.md)
 
-## Tiếng Việt
+## Windows · Tiếng Việt
 
 Một nơi để xem Live TV, phim và series từ nguồn M3U/Xtream của bạn, theo dõi lịch chương trình XMLTV và kết nối OBS Studio/XSplit để ghi nội dung.
 
@@ -29,7 +31,7 @@ Nếu dùng ZIP, giải nén toàn bộ và giữ các thư mục đi kèm. Bả
 
 Xem [hướng dẫn sử dụng](docs/GUIDE.md), [kết nối OBS/XSplit](docs/RECORDING.md) và [thông tin thư viện](docs/THIRD-PARTY.md).
 
-## English
+## Windows · English
 
 IPTV Studio is a free Windows x64 player for your own M3U/Xtream sources. It includes live TV, movies, series, XMLTV guides, favorites, viewing history, OBS/XSplit integration and scheduled recording.
 
@@ -37,7 +39,7 @@ There is no activation key or usage time limit. Donations are optional. The app 
 
 Download the installer from [Latest Releases](https://github.com/nicekings/iptv-studio/releases/latest). The .NET runtime and playback engine are included. Use **VI / EN** to change the interface language. Installed builds download verified updates in the background and install when you exit; active viewing and recording are not stopped automatically. Portable builds open the installer when you choose to update.
 
-## Updates & distribution
+## Windows updates & distribution
 
 Release metadata is digitally signed, and installer hashes are verified before automatic installation. The Windows executables are not currently Authenticode-signed. Third-party components retain their own licenses; notices are included in the download.
 
